@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>Namespace BooseSoftware1 | BooseSoftware1 Documentation </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="Namespace BooseSoftware1 | BooseSoftware1 Documentation ">
+    
+    
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="BooseSoftware1">
+
+  <h1 id="BooseSoftware1" data-uid="BooseSoftware1" class="text-break">Namespace BooseSoftware1</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+    <h3 id="classes">
+Classes
+</h3>
+      <h4><a class="xref" href="BooseSoftware1.AppArrayCommand.html">AppArrayCommand</a></h4>
+      <section><p>Defines an array declaration command for the BOOSE language.
+Supports integer and real arrays with evaluated sizes and indexed access.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppBooleanCommand.html">AppBooleanCommand</a></h4>
+      <section><p>Implements a boolean variable declaration and evaluation command
+for the BOOSE language.
+Supports optional initialization using a boolean expression.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppCanvas.html">AppCanvas</a></h4>
+      <section><p>Provides a canvas implementation used by BOOSE commands to render
+shapes, lines, text, and manage drawing state on a bitmap surface.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppCircle.html">AppCircle</a></h4>
+      <section><p>Implements a command that draws a circle on the canvas
+using a specified radius expression.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppCommandFactory.html">AppCommandFactory</a></h4>
+      <section><p>Application-specific command factory responsible for creating
+BOOSE command instances from raw command names.
+Extends <span class="xref">BOOSE.CommandFactory</span> to register custom
+language and canvas-based drawing commands.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppDrawToCommand.html">AppDrawToCommand</a></h4>
+      <section><p>Implements a command that draws a line from the current canvas
+position to a specified target coordinate.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppExtendedParser.html">AppExtendedParser</a></h4>
+      <section><p>Extends the BOOSE parser by adding enhanced parsing functionality.
+Supports multi-line program parsing, command normalization,
+assignment rewriting, and improved error reporting.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppForCommand.html">AppForCommand</a></h4>
+      <section><p>Implements a &quot;for&quot; loop command with the syntax:
+<code>for var = fromExpr to toExpr step stepExpr</code>.
+The command is linked to a matching <a class="xref" href="BooseSoftware1.EndForCommand.html">EndForCommand</a>
+during compilation using the compile stack.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppIfCommand.html">AppIfCommand</a></h4>
+      <section><p>Implements the <code>if</code> command, which evaluates a boolean condition
+and supports optional <code>else</code> and mandatory <code>endif</code> linkage.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppIntCommand.html">AppIntCommand</a></h4>
+      <section><p>Implements an integer variable declaration command
+with optional initialization using an expression.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppMethodCommand.html">AppMethodCommand</a></h4>
+      <section><p>Implements a method declaration command that defines a return type,
+method name, and optional typed parameters.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppMoveToCommand.html">AppMoveToCommand</a></h4>
+      <section><p>Implements a command that moves the drawing cursor
+to specified coordinates on the canvas.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppPeekCommand.html">AppPeekCommand</a></h4>
+      <section><p>Implements the <code>peek</code> command, which retrieves a value from
+an array at a specified index and assigns it to a variable.
+Syntax: <code>peek &lt;var&gt; = &lt;array&gt; &lt;index&gt;</code></p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppPenCommand.html">AppPenCommand</a></h4>
+      <section><p>Command that sets the canvas pen colour using RGB values.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppPokeCommand.html">AppPokeCommand</a></h4>
+      <section><p>Command that assigns a value to an array element.
+Syntax: poke &lt;array&gt; &lt;index&gt; = &lt;value&gt;</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppRealCommand.html">AppRealCommand</a></h4>
+      <section><p>Represents a real (double) variable.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppRectangleCommand.html">AppRectangleCommand</a></h4>
+      <section><p>Command that draws a rectangle on the canvas.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppResetCommand.html">AppResetCommand</a></h4>
+      <section><p>Command that resets the program state.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppTriangleCommand.html">AppTriangleCommand</a></h4>
+      <section><p>Command that draws a triangle on the canvas.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AppWhileCommand.html">AppWhileCommand</a></h4>
+      <section><p>Command that implements a WHILE loop.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.AssignCommand.html">AssignCommand</a></h4>
+      <section><p>Command that assigns a value to an existing variable.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.CallCommand.html">CallCommand</a></h4>
+      <section><p>Command that calls a user-defined method.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.ClearCommand.html">ClearCommand</a></h4>
+      <section><p>Command that clears the canvas.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.ElseCommand.html">ElseCommand</a></h4>
+      <section><p>Implements the <code>else</code> command associated with a preceding
+<a class="xref" href="BooseSoftware1.AppIfCommand.html">AppIfCommand</a>.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.EndForCommand.html">EndForCommand</a></h4>
+      <section><p>Implements the <code>endfor</code> command that marks the termination
+of a for loop and links back to its corresponding
+<a class="xref" href="BooseSoftware1.AppForCommand.html">AppForCommand</a>.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.EndIfCommand.html">EndIfCommand</a></h4>
+      <section><p>Implements the <code>endif</code> command that terminates an if/else block.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.EndMethodCommand.html">EndMethodCommand</a></h4>
+      <section><p>Implements the <code>endmethod</code> command that marks the end
+of a method declaration block.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.EndWhileCommand.html">EndWhileCommand</a></h4>
+      <section><p>Command that ends a WHILE loop.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.ExtendedStoredProgram.html">ExtendedStoredProgram</a></h4>
+      <section><p>Extended stored program with support for methods, variables, and control flow.</p>
+</section>
+      <h4><a class="xref" href="BooseSoftware1.Form1.html">Form1</a></h4>
+      <section></section>
+      <h4><a class="xref" href="BooseSoftware1.WriteCommand.html">WriteCommand</a></h4>
+      <section><p>Command that writes text to the canvas.</p>
+</section>
+
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      Generated with DocFX
+      
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

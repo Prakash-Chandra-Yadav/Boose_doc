@@ -1,0 +1,515 @@
+{
+  "source_base_path": "C:/Users/Envay/Desktop/Bounce back/BooseSoftware1 (Final)/BooseSoftware1",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppArrayCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppArrayCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppArrayCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppArrayCommand.yml\" sourcestartlinenumber=\"1\">Defines an array declaration command for the BOOSE language.\nSupports integer and real arrays with evaluated sizes and indexed access.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppBooleanCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppBooleanCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppBooleanCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppBooleanCommand.yml\" sourcestartlinenumber=\"1\">Implements a boolean variable declaration and evaluation command\nfor the BOOSE language.\nSupports optional initialization using a boolean expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppCanvas.yml\" sourcestartlinenumber=\"1\">Provides a canvas implementation used by BOOSE commands to render\nshapes, lines, text, and manage drawing state on a bitmap surface.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppCircle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppCircle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppCircle",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppCircle.yml\" sourcestartlinenumber=\"1\">Implements a command that draws a circle on the canvas\nusing a specified radius expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppCommandFactory",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">Application-specific command factory responsible for creating\nBOOSE command instances from raw command names.\nExtends <xref href=\"BOOSE.CommandFactory\" data-throw-if-not-resolved=\"false\"></xref> to register custom\nlanguage and canvas-based drawing commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppDrawToCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppDrawToCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppDrawToCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppDrawToCommand.yml\" sourcestartlinenumber=\"1\">Implements a command that draws a line from the current canvas\nposition to a specified target coordinate.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppExtendedParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppExtendedParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppExtendedParser",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppExtendedParser.yml\" sourcestartlinenumber=\"1\">Extends the BOOSE parser by adding enhanced parsing functionality.\nSupports multi-line program parsing, command normalization,\nassignment rewriting, and improved error reporting.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppForCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppForCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppForCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppForCommand.yml\" sourcestartlinenumber=\"1\">Implements a &quot;for&quot; loop command with the syntax:\n<code>for var = fromExpr to toExpr step stepExpr</code>.\nThe command is linked to a matching <xref href=\"BooseSoftware1.EndForCommand\" data-throw-if-not-resolved=\"false\"></xref>\nduring compilation using the compile stack.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppIfCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppIfCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppIfCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppIfCommand.yml\" sourcestartlinenumber=\"1\">Implements the <code>if</code> command, which evaluates a boolean condition\nand supports optional <code>else</code> and mandatory <code>endif</code> linkage.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppIntCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppIntCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppIntCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppIntCommand.yml\" sourcestartlinenumber=\"1\">Implements an integer variable declaration command\nwith optional initialization using an expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppMethodCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppMethodCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppMethodCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppMethodCommand.yml\" sourcestartlinenumber=\"1\">Implements a method declaration command that defines a return type,\nmethod name, and optional typed parameters.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppMoveToCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppMoveToCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppMoveToCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppMoveToCommand.yml\" sourcestartlinenumber=\"1\">Implements a command that moves the drawing cursor\nto specified coordinates on the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppPeekCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppPeekCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppPeekCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppPeekCommand.yml\" sourcestartlinenumber=\"1\">Implements the <code>peek</code> command, which retrieves a value from\nan array at a specified index and assigns it to a variable.\nSyntax: <code>peek &lt;var&gt; = &lt;array&gt; &lt;index&gt;</code></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppPenCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppPenCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppPenCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppPenCommand.yml\" sourcestartlinenumber=\"1\">Command that sets the canvas pen colour using RGB values.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppPokeCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppPokeCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppPokeCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppPokeCommand.yml\" sourcestartlinenumber=\"1\">Command that assigns a value to an array element.\nSyntax: poke &lt;array&gt; &lt;index&gt; = &lt;value&gt;</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppRealCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppRealCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppRealCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppRealCommand.yml\" sourcestartlinenumber=\"1\">Represents a real (double) variable.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppRectangleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppRectangleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppRectangleCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppRectangleCommand.yml\" sourcestartlinenumber=\"1\">Command that draws a rectangle on the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppResetCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppResetCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppResetCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppResetCommand.yml\" sourcestartlinenumber=\"1\">Command that resets the program state.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppTriangleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppTriangleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppTriangleCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppTriangleCommand.yml\" sourcestartlinenumber=\"1\">Command that draws a triangle on the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AppWhileCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AppWhileCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AppWhileCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AppWhileCommand.yml\" sourcestartlinenumber=\"1\">Command that implements a WHILE loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.AssignCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.AssignCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.AssignCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.AssignCommand.yml\" sourcestartlinenumber=\"1\">Command that assigns a value to an existing variable.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.CallCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.CallCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.CallCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.CallCommand.yml\" sourcestartlinenumber=\"1\">Command that calls a user-defined method.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.ClearCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.ClearCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.ClearCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.ClearCommand.yml\" sourcestartlinenumber=\"1\">Command that clears the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.ElseCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.ElseCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.ElseCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.ElseCommand.yml\" sourcestartlinenumber=\"1\">Implements the <code>else</code> command associated with a preceding\n<xref href=\"BooseSoftware1.AppIfCommand\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.EndForCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.EndForCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.EndForCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.EndForCommand.yml\" sourcestartlinenumber=\"1\">Implements the <code>endfor</code> command that marks the termination\nof a for loop and links back to its corresponding\n<xref href=\"BooseSoftware1.AppForCommand\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.EndIfCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.EndIfCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.EndIfCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.EndIfCommand.yml\" sourcestartlinenumber=\"1\">Implements the <code>endif</code> command that terminates an if/else block.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.EndMethodCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.EndMethodCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.EndMethodCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.EndMethodCommand.yml\" sourcestartlinenumber=\"1\">Implements the <code>endmethod</code> command that marks the end\nof a method declaration block.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.EndWhileCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.EndWhileCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.EndWhileCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.EndWhileCommand.yml\" sourcestartlinenumber=\"1\">Command that ends a WHILE loop.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.ExtendedStoredProgram.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.ExtendedStoredProgram.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.ExtendedStoredProgram",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.ExtendedStoredProgram.yml\" sourcestartlinenumber=\"1\">Extended stored program with support for methods, variables, and control flow.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.Form1",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.WriteCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.WriteCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1.WriteCommand",
+      "Summary": "<p sourcefile=\"api/BooseSoftware1.WriteCommand.yml\" sourcestartlinenumber=\"1\">Command that writes text to the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseSoftware1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseSoftware1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseSoftware1",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
